@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+*.pt
+*.pth
+*.safetensors
+*.npz
+*.npy
+data/raw/
+runs/
+checkpoints/
+.cache/

@@ -1,0 +1,17 @@
+# Experiment report — [run ID]
+- Date / owner:
+- Question / preregistered hypothesis:
+- Prediction time (pre-response or retrospective):
+- Related work and replication/extension:
+- Dataset, licence, group definitions:
+- Expected vs observed label rubric and ambiguity counts:
+- Model/tokenizer revision, environment, seed, config:
+- Data fingerprint, split IDs and overlap tests:
+- Baselines, primary metric, class counts:
+- Actual results:
+- Uncertainty and error analysis:
+- Confounds, negative results and limitations:
+- What is supported vs not supported:
+- Measured runtime, memory and cost:
+- Reproduction instructions:
+- Next decision:
